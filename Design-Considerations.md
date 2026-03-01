@@ -14,7 +14,7 @@ My End Users are employers, universities and teachers. They would be expecting q
 ## Requirements
 
 - **Aesthetics and Design**
-    - Have a readable font (Title: TBD, Body: TBD)
+    - Have a readable font (Mainn Title: Mayonice, Title: Recoleta, Body: Recoleta)
     - Have a readable font-size (Main Title: _ px, smaller titles: _ px, sub-headings: _ px, body: _ px)
     - Pastel Colour Palette: #7bd192 (Minty green), #f7eb7c (Light Yellow), #f78a7c (Light Red), #98ebd7 (Pastel Blue), #98c3eb (Dark Pastel Blue), #b7a0e8 (Light Purple) and #ffb8f3 (Baby Pink).
     - The background colour of each page will be one which is a lighter shade in the colour palette of the page
