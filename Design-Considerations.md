@@ -15,7 +15,7 @@ My End Users are employers, universities and teachers. They would be expecting q
 
 - **Aesthetics and Design**
     - Have a readable font (Mainn Title: Mayonice, Title: Recoleta, Body: Recoleta)
-    - Have a readable font-size (Main Title: _ px, smaller titles: _ px, sub-headings: _ px, body: _ px)
+    - Have a readable font-size (Main Title: _ px, smaller titles: 32px, sub-headings: _ px, body: 15px)
     - Pastel Colour Palette: #7bd192 (Minty green), #f7eb7c (Light Yellow), #f78a7c (Light Red), #98ebd7 (Pastel Blue), #98c3eb (Dark Pastel Blue), #b7a0e8 (Light Purple) and #ffb8f3 (Baby Pink).
     - The background colour of each page will be one which is a lighter shade in the colour palette of the page
     - The title of my website (Anya Gupta and a smaller font size Portfolio underneath it) colour would change as we switch between pages. Each page will be themes a particular colour palette (e.g. home page will be yellow-red themed while the projects page might be green-blue themed). 
