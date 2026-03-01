@@ -13,38 +13,61 @@ My End Users are employers, universities and teachers. They would be expecting q
 
 ## Requirements
 
+- **Aesthetics and Design**
+    - Have a readable font (Title: TBD, Body: TBD)
+    - Have a readable font-size (Main Title: _ px, smaller titles: _ px, sub-headings: _ px, body: _ px)
+    - Pastel Colour Palette: #7bd192 (Minty green), #f7eb7c (Light Yellow), #f78a7c (Light Red), #98ebd7 (Pastel Blue), #98c3eb (Dark Pastel Blue), #b7a0e8 (Light Purple) and #ffb8f3 (Baby Pink).
+    - The background colour of each page will be one which is a lighter shade in the colour palette of the page
+    - The title of my website (Anya Gupta and a smaller font size Portfolio underneath it) colour would change as we switch between pages. Each page will be themes a particular colour palette (e.g. home page will be yellow-red themed while the projects page might be green-blue themed). 
+
 - **Navigation Bar**
     - If mouse hovers over any of the options on the navigation bar, the colour would change to a lighter shade through a fade transition
     - Link to Homepage
     - Link to a page with a description of my skill sets
     - Link to a page containing my projects and their description (including what languages I used) 
+    - Each option will have a background colour which matches their page's colour palette
 
 - **Home Page**
     - Description of myself and this website
     - Include a circular image of myself
     - Have an option of contacting me through sending an email
+    - Colour theme: Yellow - Red
 
 - **Footer**
     - Have an option of finding my Github through a Github icon
     - Have an option of finding my YouTubes through YouTube icons
     - Have an email button with a Gmail icon so that it is more accessible at any point throughout the website
     - Copyrighted to myself
+    - Colour Palette: Changes with what page we are on
+
+- **Page with my Projects**
+    - Colour Palette: Green-blue
+    - Includes at least one project (Māui Dolphins Fact Page)
+    - Give a description for each project by describing what coding languages were used in it
+    - Each project is put in a box (there are 2 boxes across te page in total), with a border radius of _ px, and border thickness of _ px
+
+- **Page with my Skillset**
+    - Have a description of my skills
+    - Each of my skills will be put in boxes with a border radius of _ px, and drop-shadow of _ px
+    - Each box with contain my current level of expertise in that specific language
+    - My skills will be followed by a logo of that language/skill to make the website more easier to understand
+
 
 ## Implications
 
 ### Aesthetics
->Aesthetics is about...
+>Aesthetics is about having a consistent colour palette and style throughout the website so that it look pleasing and nice to my end-users.
 
->I will address this by...
+>I will address this by making sure I have decided my colour palette before I start to code. Also, I will make sure I know my fonts before I change them so that they stay consistent.
 
 
 ### Functionality
->Functionality is about...
+>Functionality is about making sure my website does what it is supposed to do. For example, the navigation bar should take the user to the correct page. 
 
->I will address this by...
+>I will address this by making sure I keep running my website as I code so that I can see my progress and find and solve any bugs throughout the coding journey.
 
 
 ### Usability
->Usability is about...
+>Usability is about making sure my website is easy to use and isn't overcomplicated or too simplified (so very minimalistic with very little details wouldn't be very good either) for my intended end-users.
 
->I will address this by...
+>I will address this by testing my website on some sample end-users to see whether they can easy use the website or not. Moreover, initially while coding, I will try to make my website simple with a good balance of pictures and texts so that it is easy to navigate.
