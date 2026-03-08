@@ -47,6 +47,7 @@ My End Users are employers, universities and teachers. They would be expecting q
     - Each project is put in a box (there are 2 boxes across te page in total), with a border radius of _ px, and border thickness of _ px
 
 - **Page with my Skillset**
+    - Colour Palette: Purple-pink
     - Have a description of my skills
     - Each of my skills will be put in boxes with a border radius of _ px, and drop-shadow of _ px
     - Each box with contain my current level of expertise in that specific language
