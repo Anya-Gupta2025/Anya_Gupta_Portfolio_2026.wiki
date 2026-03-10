@@ -5,9 +5,9 @@ Even though this website is for Year 11, I will collect all the work over the ye
 
 
 ## End Users
-My End Users are employers, universities and teachers. They would be expecting quite similar features in my portfolio, but here is a more detail description:
-- **Employers**: They are people with experience in whatever they are employing for. They are looking for details, my skillset, a cohesive and easy environment to view my projects to assess my capability. If I am showing that skillset has a good range, they would to see examples of my work which uses those skills (I will need to add some python and java projects later in the year to demonstrate my skills). 
-- **Universities**: Similar to employers, universities are looking to see a demonstration of my skills in a readable and easy-to-navigate website. Universities are looking for people who excel in their skills and people who are unique. They are looking for people who have a specific purpose of are doing something which is different. So they would expect to see a range of projects with clear descriptions and purpose in my portfolio.
+My End Users are employers, universities and teachers. They would be expecting quite similar features in my portfolio, but here is a more detailed description:
+- **Employers**: They are people with experience in whatever they are employing for. They are looking for details, my skillset, a cohesive and easy environment to view my projects to assess my capability. If I am showing that skillset has a good range, they would want to see examples of my work which uses those skills (I will need to add some python and java projects later in the year to demonstrate my skills). 
+- **Universities**: Similar to employers, universities are looking to see a demonstration of my skills in a readable and easy-to-navigate website. Universities are looking for people who excel in their skills and people who are unique. They are looking for people who have a specific purpose or are doing something which is different. So they would expect to see a range of projects with clear descriptions and purpose in my portfolio.
 - **Teachers**: Teachers may look at my portfolio to learn more about what my skillset is. Similar to universities and employers, they are looking for an easy-to-navigate environment with nothing too complex, all the while displaying my projects. Moreover, since this is an assessment, teachers are looking for some criteria, and this portfolio would reflect those.
 
 
@@ -22,7 +22,7 @@ My End Users are employers, universities and teachers. They would be expecting q
     - There will my a logo with my name on it in the navigation bar.
 
 - **Navigation Bar**
-    - If mouse hovers over any of the options on the navigation bar, the colour would change to a lighter shade through a fade transition
+    - If mouse hovers over any of the options on the navigation bar, the colour changes to a lighter shade through a fade transition
     - Link to Homepage
     - Link to a page with a description of my skill sets
     - Link to a page containing my projects and their description (including what languages I used) 
@@ -47,11 +47,16 @@ My End Users are employers, universities and teachers. They would be expecting q
     - Give a description for each project by describing what coding languages were used in it
     - Each project is put in a box, with a border radius of 30px, and border thickness of 5px
 
+- **Each Project Page**
+    - Colour Palette: Green-blue
+    - Includes a description of my project
+    - Will have a similar layout to the projects page (same border radius, colour, etc.)
+
 - **Page with my Skillset**
     - Colour Palette: Purple-pink
     - Have a description of my skills
     - Each of my skills will be put in boxes with a border radius of 30 px, and drop-shadow of 0px 4px 10px
-    - Each box with contain my current level of expertise in that specific language
+    - Each box will contain my current level of expertise in that specific language
     - My skills will be followed by a logo of that language/skill to make the website more easier to understand
 
 
@@ -60,16 +65,16 @@ My End Users are employers, universities and teachers. They would be expecting q
 ### Aesthetics
 >Aesthetics is about having a consistent colour palette and style throughout the website so that it look pleasing and nice to my end-users.
 
->I will address this by making sure I have decided my colour palette before I start to code. Also, I will make sure I know my fonts before I change them so that they stay consistent.
+>I will address this by making sure I have decided my colour palette before I start to code. Also, I will make sure I know my fonts before I change them so that they stay consistent. Moreover, I will have a basic layout in my mind so that I can produce a website which looks pleasing to the eye. 
 
 
 ### Functionality
 >Functionality is about making sure my website does what it is supposed to do. For example, the navigation bar should take the user to the correct page. 
 
->I will address this by making sure I keep running my website as I code so that I can see my progress and find and solve any bugs throughout the coding journey.
+>I will address this by making sure I keep running my website as I code so that I can see my progress and find and solve any bugs throughout the coding journey. Moreover, the live preview extension will help me with this. Moreover, I will increase the frequency of tests while I am working on key functionality features such as buttons, links, etc.
 
 
 ### Usability
 >Usability is about making sure my website is easy to use and isn't overcomplicated or too simplified (so very minimalistic with very little details wouldn't be very good either) for my intended end-users.
 
->I will address this by testing my website on some sample end-users to see whether they can easy use the website or not. Moreover, initially while coding, I will try to make my website simple with a good balance of pictures and texts so that it is easy to navigate.
+>I will address this by testing my website on some sample end-users to see whether they can easily use the website or not. Moreover, initially while coding, I will try to make my website simple with a good balance of pictures and texts so that it is easy to navigate.
