@@ -1,12 +1,12 @@
 ## Overview
-When employers are looking to give a job to a potential candidate, they want to learn more about the projects and the experience the candidate has. As a CV cannot include links to my projects, this website is all about me, my projects, and my experience with digital technology. Through a cohesive display, this website can be easily used to view my work and assess my skills. 
+When employers are looking to give a job to a potential candidate, they want to learn more about the projects and the experience the candidate has. As a CV cannot include links to my projects, this website is all about me, my projects, and my experience in digital technology. Through a cohesive display, this website can be easily used to view my work and assess my skills. 
 
-Since this website is for my Year 11, I will collect all the work over the year and put it into here so that it becomes easier for me and other interested individual to track my progress and skills.
+Even though this website is for Year 11, I will collect all the work over the year and from previous years and put it into here so that it becomes easier for me and other interested individuals to track my progress and skills.
 
 
 ## End Users
-My End Users are employers, universities and teachers. They would be expecting quite similar points in my portfolio, but here is a more detail description:
-- **Employers**: They are people with experience in whatever they are employing for. They are looking for details, my skillset, a cohesive and easy environment to view my projects to assess my capability. If I am showing that skillset has a good range, they would to see examples of my work which uses those skills. 
+My End Users are employers, universities and teachers. They would be expecting quite similar features in my portfolio, but here is a more detail description:
+- **Employers**: They are people with experience in whatever they are employing for. They are looking for details, my skillset, a cohesive and easy environment to view my projects to assess my capability. If I am showing that skillset has a good range, they would to see examples of my work which uses those skills (I will need to add some python and java projects later in the year to demonstrate my skills). 
 - **Universities**: Similar to employers, universities are looking to see a demonstration of my skills in a readable and easy-to-navigate website. Universities are looking for people who excel in their skills and people who are unique. They are looking for people who have a specific purpose of are doing something which is different. So they would expect to see a range of projects with clear descriptions and purpose in my portfolio.
 - **Teachers**: Teachers may look at my portfolio to learn more about what my skillset is. Similar to universities and employers, they are looking for an easy-to-navigate environment with nothing too complex, all the while displaying my projects. Moreover, since this is an assessment, teachers are looking for some criteria, and this portfolio would reflect those.
 
@@ -14,11 +14,12 @@ My End Users are employers, universities and teachers. They would be expecting q
 ## Requirements
 
 - **Aesthetics and Design**
-    - Have a readable font (Mainn Title: Mayonice, Title: Recoleta, Body: Recoleta)
-    - Have a readable font-size (Main Title: _ px, smaller titles: 32px, sub-headings: _ px, body: 15px)
+    - Have a readable font (Main Title: Mayonice, Title: Recoleta, Body: Classy Vogue)
+    - Have a readable font-size (Main Title: depends on place, smaller titles: depends on place, body: 15px)
     - Pastel Colour Palette: #7bd192 (Minty green), #f7eb7c (Light Yellow), #f78a7c (Light Red), #98ebd7 (Pastel Blue), #98c3eb (Dark Pastel Blue), #b7a0e8 (Light Purple) and #ffb8f3 (Baby Pink).
     - The background colour of each page will be one which is a lighter shade in the colour palette of the page
-    - The title of my website (Anya Gupta and a smaller font size Portfolio underneath it) colour would change as we switch between pages. Each page will be themes a particular colour palette (e.g. home page will be yellow-red themed while the projects page might be green-blue themed). 
+    - Each page will be themes a particular colour palette (e.g. home page will be yellow-red themed while the projects page might be green-blue themed). 
+    - There will my a logo with my name on it in the navigation bar.
 
 - **Navigation Bar**
     - If mouse hovers over any of the options on the navigation bar, the colour would change to a lighter shade through a fade transition
@@ -29,7 +30,7 @@ My End Users are employers, universities and teachers. They would be expecting q
 
 - **Home Page**
     - Description of myself and this website
-    - Include a circular image of myself
+    - Include a circular image of myself - width 300px with yellow border of 5px
     - Have an option of contacting me through sending an email
     - Colour theme: Yellow - Red
 
@@ -44,12 +45,12 @@ My End Users are employers, universities and teachers. They would be expecting q
     - Colour Palette: Green-blue
     - Includes at least one project (Māui Dolphins Fact Page)
     - Give a description for each project by describing what coding languages were used in it
-    - Each project is put in a box (there are 2 boxes across te page in total), with a border radius of _ px, and border thickness of _ px
+    - Each project is put in a box, with a border radius of 30px, and border thickness of 5px
 
 - **Page with my Skillset**
     - Colour Palette: Purple-pink
     - Have a description of my skills
-    - Each of my skills will be put in boxes with a border radius of _ px, and drop-shadow of _ px
+    - Each of my skills will be put in boxes with a border radius of 30 px, and drop-shadow of 0px 4px 10px
     - Each box with contain my current level of expertise in that specific language
     - My skills will be followed by a logo of that language/skill to make the website more easier to understand
 
